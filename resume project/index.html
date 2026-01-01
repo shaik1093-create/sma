@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Colorful Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>🎨 Smart Resume Builder</h1>
+  <p>Create colorful & professional resumes instantly</p>
+</header>
+
+<div class="container">
+
+  <!-- INPUT FORM -->
+  <div class="card form-card">
+    <h2>Enter Details</h2>
+
+    <input id="name" placeholder="Full Name">
+    <input id="role" placeholder="Job Role">
+    <input id="email" placeholder="Email">
+    <input id="phone" placeholder="Phone">
+
+    <input id="linkedin" placeholder="LinkedIn URL">
+    <input id="github" placeholder="GitHub URL">
+    <input id="portfolio" placeholder="Portfolio Website">
+
+    <textarea id="summary" placeholder="Profile Summary"></textarea>
+    <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+    <textarea id="education" placeholder="Education"></textarea>
+    <textarea id="experience" placeholder="Experience"></textarea>
+
+    <button onclick="generateResume()">✨ Generate Resume</button>
+    <button class="download" onclick="window.print()">⬇ Download PDF</button>
+  </div>
+
+  <!-- RESUME PREVIEW -->
+  <div class="card resume-card" id="resume">
+    <div class="resume-header">
+      <h2 id="r-name">Your Name</h2>
+      <p id="r-role">Job Role</p>
+    </div>
+
+    <div class="contact">
+      <p><i class="fa fa-envelope"></i> <span id="r-email"></span></p>
+      <p><i class="fa fa-phone"></i> <span id="r-phone"></span></p>
+    </div>
+
+    <div class="links">
+      <a id="r-linkedin" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a id="r-github" target="_blank"><i class="fab fa-github"></i></a>
+      <a id="r-portfolio" target="_blank"><i class="fa fa-globe"></i></a>
+    </div>
+
+    <section>
+      <h3>Profile</h3>
+      <p id="r-summary"></p>
+    </section>
+
+    <section>
+      <h3>Skills</h3>
+      <ul id="r-skills"></ul>
+    </section>
+
+    <section>
+      <h3>Education</h3>
+      <p id="r-education"></p>
+    </section>
+
+    <section>
+      <h3>Experience</h3>
+      <p id="r-experience"></p>
+    </section>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
